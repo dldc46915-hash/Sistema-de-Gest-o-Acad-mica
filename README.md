@@ -32,4 +32,4 @@ Diagrama estruturado para armazenar os dados de clientes, contas de acesso, card
 ## 🎥 Demonstração do Site (Versão Final)
 Vídeo demonstrando o funcionamento do site reconstruído, incluindo o acesso com conta de usuário e o fluxo para realizar um pedido:
 
-https://github.com
+https://github.comh
