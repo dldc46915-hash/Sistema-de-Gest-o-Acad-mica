@@ -23,7 +23,7 @@ Após uma primeira versão considerada incompleta pela avaliadora (fomentadora),
 ---
 
 ## 📊 Modelagem de Banco de Dados
-Diagrama estruturado para armazenar os dados de clientes, contas de acesso, cardápio e registro de 
+Diagrama estruturado para armazenar os dados de clientes, contas de acesso, cardápio e registro de pedidos:
 
 https://canva.link/o7zjr6gwxli1ig0
 
