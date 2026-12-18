@@ -25,9 +25,9 @@ Após uma primeira versão considerada incompleta pela avaliadora (fomentadora),
 ## 📊 Modelagem de Banco de Dados
 Diagrama estruturado para armazenar os dados de clientes, contas de acesso, cardápio e registro de 
 
----
+https://canva.link/o7zjr6gwxli1ig0
 
 ## 🎥 Demonstração do Site (Versão Final)
 Vídeo demonstrando o funcionamento do site reconstruído, incluindo o acesso com conta de usuário e o fluxo para realizar um pedido:
 
-
+https://canva.link/q8s13ad5in3xey1
