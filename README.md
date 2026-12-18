@@ -25,11 +25,11 @@ Após uma primeira versão considerada incompleta pela avaliadora (fomentadora),
 ## 📊 Modelagem de Banco de Dados
 Diagrama estruturado para armazenar os dados de clientes, contas de acesso, cardápio e registro de pedidos:
 
-![Diagrama de Banco de Dados](nome-da-foto-diagrama.png)
+
 
 ---
 
 ## 🎥 Demonstração do Site (Versão Final)
 Vídeo demonstrando o funcionamento do site reconstruído, incluindo o acesso com conta de usuário e o fluxo para realizar um pedido:
 
-https://github.comh
+
